@@ -3,7 +3,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?logo=fastapi)
 ![Railway](https://img.shields.io/badge/Deployed_on-Railway-0B0D0E?logo=railway)
 
-# Assignment 02: AI-Enhanced Gameplay (`by llm()`) 
+# AI-Enhanced Gameplay (`by llm()`) 
 
 This project demonstrates enhancing a Jac "guessing game" by delegating functions to a Large Language Model (LLM) using the `by llm()` feature. The Jac compiler/runtime handles the communication with the LLM and maps the responses to pre-defined types.
 

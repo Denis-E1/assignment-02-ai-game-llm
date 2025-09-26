@@ -22,8 +22,7 @@ assignment-02-ai-game-llm/
 ├─ app.py               # FastAPI adapter → runs `jac run main.jac`
 ├─ requirements.txt     # jaclang, byllm, fastapi, uvicorn
 ├─ .gitignore
-└─ docs/
-   └─ screenshots/
+   
 ```
 
 -----
